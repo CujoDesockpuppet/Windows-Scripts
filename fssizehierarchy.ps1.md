@@ -38,7 +38,7 @@ The Script
 PowerShell
 
 # Requires PowerShell 5.1 or later for full functionality.
-# Author: The Kevin (Converted to PowerShell by Google's Gemini AI)
+# Author: The Kevin 
 # Find all directories recursively, then for each directory
 # print out with sizes and in a hierarchy.
 
@@ -122,5 +122,6 @@ while ($true) {
         $keep_log = Read-Host -Prompt "Invalid input. Please answer with 'y' or 'n'."
     }
 }
+
 
 Stop-Transcript
